@@ -164,11 +164,11 @@ class Lab9
 
     Console.Write("Введите K (количество различных обязательных слов): ");
     int k9 = Convert.ToInt32(Console.ReadLine());
-    string[] words = new string[k9];
+    string[] words9 = new string[k9];
     for (int i = 0; i < k9; i++)
     {
-      Console.Write($"words[{i}] = ");
-      words[i] = Console.ReadLine();
+      Console.Write($"words9[{i}] = ");
+      words9[i] = Console.ReadLine();
     }
     int[] counts = new int[k9];
     int found = 0;
@@ -176,7 +176,7 @@ class Lab9
     int minLength = -1;
     for (int right = 0; right < a9.Length; right++)
     {
-      int index = Array.IndexOf(words, a9[right]);
+      int index = Array.IndexOf(words9, a9[right]);
       if (index != -1)
       {
         counts[index]++;
@@ -194,7 +194,7 @@ class Lab9
         {
           minLength = length;
         }
-        index = Array.IndexOf(words, a9[left]);
+        index = Array.IndexOf(words9, a9[left]);
         if (index != -1)
         {
           counts[index]--;

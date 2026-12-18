@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/arina/Documents/Политех/АиП/C#/Lab05/Lab05.csproj",
+      "projectUniqueName": "/Users/arina/Documents/Политех/АиП/git/Лабораторные работы/Lab05/Lab05.csproj",
       "projectName": "Lab05",
-      "projectPath": "/Users/arina/Documents/Политех/АиП/C#/Lab05/Lab05.csproj",
+      "projectPath": "/Users/arina/Documents/Политех/АиП/git/Лабораторные работы/Lab05/Lab05.csproj",
       "packagesPath": "/Users/arina/.nuget/packages/",
-      "outputPath": "/Users/arina/Documents/Политех/АиП/C#/Lab05/obj/",
+      "outputPath": "/Users/arina/Documents/Политех/АиП/git/Лабораторные работы/Lab05/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/arina/.nuget/NuGet/NuGet.Config"
