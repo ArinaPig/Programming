@@ -1,0 +1,14 @@
+/Users/arina/Documents/Политех/АиП/C#/Lab05/bin/Debug/net10.0/Lab05
+/Users/arina/Documents/Политех/АиП/C#/Lab05/bin/Debug/net10.0/Lab05.deps.json
+/Users/arina/Documents/Политех/АиП/C#/Lab05/bin/Debug/net10.0/Lab05.runtimeconfig.json
+/Users/arina/Documents/Политех/АиП/C#/Lab05/bin/Debug/net10.0/Lab05.dll
+/Users/arina/Documents/Политех/АиП/C#/Lab05/bin/Debug/net10.0/Lab05.pdb
+/Users/arina/Documents/Политех/АиП/C#/Lab05/obj/Debug/net10.0/Lab05.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arina/Documents/Политех/АиП/C#/Lab05/obj/Debug/net10.0/Lab05.AssemblyInfoInputs.cache
+/Users/arina/Documents/Политех/АиП/C#/Lab05/obj/Debug/net10.0/Lab05.AssemblyInfo.cs
+/Users/arina/Documents/Политех/АиП/C#/Lab05/obj/Debug/net10.0/Lab05.csproj.CoreCompileInputs.cache
+/Users/arina/Documents/Политех/АиП/C#/Lab05/obj/Debug/net10.0/Lab05.dll
+/Users/arina/Documents/Политех/АиП/C#/Lab05/obj/Debug/net10.0/refint/Lab05.dll
+/Users/arina/Documents/Политех/АиП/C#/Lab05/obj/Debug/net10.0/Lab05.pdb
+/Users/arina/Documents/Политех/АиП/C#/Lab05/obj/Debug/net10.0/Lab05.genruntimeconfig.cache
+/Users/arina/Documents/Политех/АиП/C#/Lab05/obj/Debug/net10.0/ref/Lab05.dll
