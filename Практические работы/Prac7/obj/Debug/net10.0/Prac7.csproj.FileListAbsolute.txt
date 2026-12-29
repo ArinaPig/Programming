@@ -1,0 +1,14 @@
+/Users/arina/Documents/Политех/АиП/C#/Prac7/bin/Debug/net10.0/Prac7
+/Users/arina/Documents/Политех/АиП/C#/Prac7/bin/Debug/net10.0/Prac7.deps.json
+/Users/arina/Documents/Политех/АиП/C#/Prac7/bin/Debug/net10.0/Prac7.runtimeconfig.json
+/Users/arina/Documents/Политех/АиП/C#/Prac7/bin/Debug/net10.0/Prac7.dll
+/Users/arina/Documents/Политех/АиП/C#/Prac7/bin/Debug/net10.0/Prac7.pdb
+/Users/arina/Documents/Политех/АиП/C#/Prac7/obj/Debug/net10.0/Prac7.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arina/Documents/Политех/АиП/C#/Prac7/obj/Debug/net10.0/Prac7.AssemblyInfoInputs.cache
+/Users/arina/Documents/Политех/АиП/C#/Prac7/obj/Debug/net10.0/Prac7.AssemblyInfo.cs
+/Users/arina/Documents/Политех/АиП/C#/Prac7/obj/Debug/net10.0/Prac7.csproj.CoreCompileInputs.cache
+/Users/arina/Documents/Политех/АиП/C#/Prac7/obj/Debug/net10.0/Prac7.dll
+/Users/arina/Documents/Политех/АиП/C#/Prac7/obj/Debug/net10.0/refint/Prac7.dll
+/Users/arina/Documents/Политех/АиП/C#/Prac7/obj/Debug/net10.0/Prac7.pdb
+/Users/arina/Documents/Политех/АиП/C#/Prac7/obj/Debug/net10.0/Prac7.genruntimeconfig.cache
+/Users/arina/Documents/Политех/АиП/C#/Prac7/obj/Debug/net10.0/ref/Prac7.dll

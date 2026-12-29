@@ -1,0 +1,14 @@
+/Users/arina/Documents/Политех/АиП/C#/Prac3/bin/Debug/net10.0/Prac3
+/Users/arina/Documents/Политех/АиП/C#/Prac3/bin/Debug/net10.0/Prac3.deps.json
+/Users/arina/Documents/Политех/АиП/C#/Prac3/bin/Debug/net10.0/Prac3.runtimeconfig.json
+/Users/arina/Documents/Политех/АиП/C#/Prac3/bin/Debug/net10.0/Prac3.dll
+/Users/arina/Documents/Политех/АиП/C#/Prac3/bin/Debug/net10.0/Prac3.pdb
+/Users/arina/Documents/Политех/АиП/C#/Prac3/obj/Debug/net10.0/Prac3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arina/Documents/Политех/АиП/C#/Prac3/obj/Debug/net10.0/Prac3.AssemblyInfoInputs.cache
+/Users/arina/Documents/Политех/АиП/C#/Prac3/obj/Debug/net10.0/Prac3.AssemblyInfo.cs
+/Users/arina/Documents/Политех/АиП/C#/Prac3/obj/Debug/net10.0/Prac3.csproj.CoreCompileInputs.cache
+/Users/arina/Documents/Политех/АиП/C#/Prac3/obj/Debug/net10.0/Prac3.dll
+/Users/arina/Documents/Политех/АиП/C#/Prac3/obj/Debug/net10.0/refint/Prac3.dll
+/Users/arina/Documents/Политех/АиП/C#/Prac3/obj/Debug/net10.0/Prac3.pdb
+/Users/arina/Documents/Политех/АиП/C#/Prac3/obj/Debug/net10.0/Prac3.genruntimeconfig.cache
+/Users/arina/Documents/Политех/АиП/C#/Prac3/obj/Debug/net10.0/ref/Prac3.dll

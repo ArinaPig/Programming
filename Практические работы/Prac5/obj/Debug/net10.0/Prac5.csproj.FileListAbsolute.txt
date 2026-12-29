@@ -1,0 +1,14 @@
+/Users/arina/Documents/Политех/АиП/C#/Prac5/bin/Debug/net10.0/Prac5
+/Users/arina/Documents/Политех/АиП/C#/Prac5/bin/Debug/net10.0/Prac5.deps.json
+/Users/arina/Documents/Политех/АиП/C#/Prac5/bin/Debug/net10.0/Prac5.runtimeconfig.json
+/Users/arina/Documents/Политех/АиП/C#/Prac5/bin/Debug/net10.0/Prac5.dll
+/Users/arina/Documents/Политех/АиП/C#/Prac5/bin/Debug/net10.0/Prac5.pdb
+/Users/arina/Documents/Политех/АиП/C#/Prac5/obj/Debug/net10.0/Prac5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arina/Documents/Политех/АиП/C#/Prac5/obj/Debug/net10.0/Prac5.AssemblyInfoInputs.cache
+/Users/arina/Documents/Политех/АиП/C#/Prac5/obj/Debug/net10.0/Prac5.AssemblyInfo.cs
+/Users/arina/Documents/Политех/АиП/C#/Prac5/obj/Debug/net10.0/Prac5.csproj.CoreCompileInputs.cache
+/Users/arina/Documents/Политех/АиП/C#/Prac5/obj/Debug/net10.0/Prac5.dll
+/Users/arina/Documents/Политех/АиП/C#/Prac5/obj/Debug/net10.0/refint/Prac5.dll
+/Users/arina/Documents/Политех/АиП/C#/Prac5/obj/Debug/net10.0/Prac5.pdb
+/Users/arina/Documents/Политех/АиП/C#/Prac5/obj/Debug/net10.0/Prac5.genruntimeconfig.cache
+/Users/arina/Documents/Политех/АиП/C#/Prac5/obj/Debug/net10.0/ref/Prac5.dll
