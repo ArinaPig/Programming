@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/arina/Documents/Политех/АиП/C#/Prac7/Prac7.csproj": {}
+    "/Users/arina/Documents/Политех/АиП/git/Практические работы/Prac7/Prac7.csproj": {}
   },
   "projects": {
-    "/Users/arina/Documents/Политех/АиП/C#/Prac7/Prac7.csproj": {
+    "/Users/arina/Documents/Политех/АиП/git/Практические работы/Prac7/Prac7.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/arina/Documents/Политех/АиП/C#/Prac7/Prac7.csproj",
+        "projectUniqueName": "/Users/arina/Documents/Политех/АиП/git/Практические работы/Prac7/Prac7.csproj",
         "projectName": "Prac7",
-        "projectPath": "/Users/arina/Documents/Политех/АиП/C#/Prac7/Prac7.csproj",
+        "projectPath": "/Users/arina/Documents/Политех/АиП/git/Практические работы/Prac7/Prac7.csproj",
         "packagesPath": "/Users/arina/.nuget/packages/",
-        "outputPath": "/Users/arina/Documents/Политех/АиП/C#/Prac7/obj/",
+        "outputPath": "/Users/arina/Documents/Политех/АиП/git/Практические работы/Prac7/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/arina/.nuget/NuGet/NuGet.Config"
